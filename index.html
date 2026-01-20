@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu Đồ </title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #dfd76f;
+            margin: 0;
+        }
+
+        header {
+            background-color: #dfd76f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #dfd76f;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        h2 {
+            color: #e65100;
+            border-bottom: 2px solid #ff9800;
+            padding-bottom: 5px;
+        }
+
+        .menu-item {
+            background-color: white;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+            display: flex;
+            gap: 15px;
+        }
+
+        .menu-item img {
+            width: 150px;
+            height: 100px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .menu-info a {
+            color: #1976d2;
+            text-decoration: none;
+        }
+
+        .menu-info a:hover {
+            text-decoration: underline;
+        }
+
+        .price {
+            color: #d84315;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #dfd76f;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍽 MENU ĐỒ ĂN</h1>
+    <p>Nhà Hàng 12A07</p>
+</header>
+
+<nav>
+    <a href="#monchinh">Món chính</a>
+    <a href="#douong">Đồ uống</a>
+    <a href="#trangmieng">Tráng miệng</a>
+</nav>
+
+<div class="container">
+
+    <h2 id="monchinh">🍜 Món chính</h2>
+
+    <div class="menu-item">
+        <img src="https://i.pinimg.com/originals/40/c8/dd/40c8dd1e275fc67c22cda8b95ea8f8ed.jpg" alt="Phở bò">
+        <div class="menu-info">
+            <h3>Phở bò</h3>
+            <p>Phở truyền thống của Việt Nam với nước dùng đậm đà.</p>
+            <p class="price">45.000 VNĐ</p>
+            <a href="https://vi.wikipedia.org/wiki/Ph%E1%BB%9F" target="_blank">
+                🔗 Xem thông tin về phở
+            </a>
+        </div>
+    </div>
+
+    <div class="menu-item">
+        <img src="https://cdn-www.vinid.net/c204fe57-com-ga-hai-nam-4.jpg" alt="Cơm gà">
+        <div class="menu-info">
+            <h3>Cơm gà</h3>
+            <p>Cơm ăn kèm thịt gà, phổ biến tại nhiều vùng Việt Nam.</p>
+            <p class="price">35.000 VNĐ</p>
+            <a href="https://vi.wikipedia.org/wiki/C%C6%A1m_g%C3%A0" target="_blank">
+                🔗 Xem thông tin về cơm gà
+            </a>
+        </div>
+    </div>
+
+    <h2 id="douong">🥤 Đồ uống</h2>
+
+    <div class="menu-item">
+        <img src="https://truejuice.vn/articles/wp-content/uploads/2021/04/nuoc-ep-rau-ma-tot-cho-tim-mach-1024x683.jpg" alt="Trà chanh">
+        <div class="menu-info">
+            <h3>Rau má</h3>
+            <p>Đồ uống giải khát phổ biến của giới trẻ, có nguồn gốc từ Thanh Hóa.</p>
+            <p class="price">15.000 VNĐ</p>
+            <a href="https://www.eamgroup.vn/Huu-ich/cong-dung-cua-nuoc-rau-ma-luu-y-khi-uong-nuoc-rau-ma-10DO01149#:~:text=N%C6%B0%E1%BB%9Bc%20rau%20m%C3%A1%20l%C3%A0%20m%E1%BB%99t%20lo%E1%BA%A1i%20n%C6%B0%E1%BB%9Bc%20u%E1%BB%91ng,n%C6%B0%E1%BB%9Bc%20ch%C3%A2u%20%C3%81%2C%20trong%20%C4%91%C3%B3%20c%C3%B3%20Vi%E1%BB%87t%20Nam." target="_blank">
+                🔗 Xem thông tin về rau má
+            </a>
+        </div>
+    </div>
+
+    <h2 id="trangmieng">🍮 Tráng miệng</h2>
+
+    <div class="menu-item">
+        <img src="https://bing.com/th?id=OSK.d9241d66c7f1f14f8afadbfdf24e4aaa" alt="Bánh flan">
+        <div class="menu-info">
+            <h3>Bánh flan</h3>
+            <p>Món tráng miệng mềm mịn làm từ trứng và sữa.</p>
+            <p class="price">10.000 VNĐ</p>
+            <a href="https://vi.wikipedia.org/wiki/Cr%C3%A8me_caramel" target="_blank">
+                🔗 Xem thông tin về bánh flan
+            </a>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p> Nhà Hàng 12A07
+        Liên hệ : 07794146**
+                : nguyenhuyhoang092008@gmail.com
+    </p>
+    <p style="color: rgb(255, 255, 255); font-style: italic;">
+    Chúc Quý Khách Ngong Miệng.
+</p>
+</footer>
+
+</body>
+</html>
